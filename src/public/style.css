@@ -1,0 +1,84 @@
+body{
+    display: block;
+    background-color: rgb(190, 190, 190);
+    padding:0px;
+    margin:0px
+}
+
+/*CABEÇA*/
+header{
+    display:flex;
+    justify-content: start;
+    background-color: rgb(119, 119, 119);
+    font-size: x-large;
+    padding-left: 15px;
+}
+nav{
+    display:flex;
+    height: 50px;
+    margin:0px;
+    padding:0px;
+    justify-content: start;
+    background-color: grey;
+    
+}
+nav > ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    padding-inline-start: 0px;
+}
+.naviLi{
+    margin: 20px;
+    font-size: larger;
+}
+/*CORPO*/
+main{
+    margin:0px;
+    padding:0px;
+    height: 750px;
+}
+main > ul{
+    margin:0px;
+    padding:0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+
+}
+.mainLiAlimento{
+    display: flex;
+    height: 200px;
+    width: 300px;
+    /* background-color: rgb(47, 51, 51); */
+    background-color: red;
+    margin: 15px;
+    margin-top:115px;
+    border-radius: 30px;
+    transition: transform 0.2s ease;
+    cursor: pointer;
+}
+/*PÉ*/
+footer{
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    padding-top: 20px;
+    font-size: larger;
+    margin:0px;
+    height: 60px;
+    background-color: rgb(77, 77, 77);
+}
+
+/*GERAL*/
+a {
+    text-decoration: none;
+    color:black;
+}
+
+/*ANIMAÇÃO*/
+
+.mainLiAlimento:hover {
+  transform: scale(1.1);
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <title>Cardápio</title>
+</head>
+
+<body>
+    <header>
+        <h1>Café Do Pedro</h1>
+    </header>
+    <Nav>
+        <ul>
+            <li class="naviLi"><a href="/cardapio">Home</a></li>
+            <li class="naviLi"><a href="/carrinho">Carrinho</a></li>
+        </ul>
+        <ul>
+            <li class="naviLi">Bebidas quentes</li>
+            <li class="naviLi">Bebidas geladas</li>
+            <li class="naviLi">Lanches e salgados</li>
+            <li class="naviLi">Doces</li>
+        </ul>
+    </Nav>
+    <main>
+        <form action="/cardapio">
+            <select name="categoria" id="">
+                <% for(let i=0; i < categoriaArr.length; i++) { %>
+                    <option value="<%=categoriaArr[i]%>" class="mainAliento">
+                        <%=categoriaArr[i]%>
+                    </option>
+                    <% } %>
+            </select>
+
+            <button type="submit">clica</button>
+        </form>
+
+
+<ul>
+    <% produtosFiltrados.forEach(produtos => { %>
+        <li class="mainLiAlimento"><%= produtos.nome %>
+        <%= produtos.descricao %>
+        <!-- <%= produtos.imagem %> -->
+        <%= produtos.preco %>
+            %></li>
+    <%}) %>
+    </ul>
+
+    </main>
+    <footer>
+        Todos os direitos reservados pertencem a Pedro Moura Ferreira
+    </footer>
+</body>
+
+</html>
